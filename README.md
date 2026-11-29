@@ -1426,6 +1426,18 @@ ya pkg add bmcszk/yazi-album-plugin
 
 <details>
 <summary>
+<a href="https://github.com/philyoon/zipfs.yazi">zipfs.yazi</a> - Browse zip, 7z, rar and tar archives as folders, edit zip and 7z in place (encrypted ones too), and compress, extract or convert them. Linux and macOS.
+</summary>
+
+```bash
+ya pkg add philyoon/zipfs
+# Requirements: 7-Zip as 7zz, fzf (optional, for search), yazi 26.9.1
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/hawkff/zippity">zippity.yazi</a> - Browse archives as folders through Yazi's virtual filesystem, preview and extract members, and create or edit ZIP, 7z, and RAR archives with 7-Zip. Linux and macOS.
 </summary>
 
