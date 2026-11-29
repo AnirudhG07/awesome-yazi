@@ -1125,6 +1125,17 @@ ya pkg add pakhromov/localsend
 
 <details>
 <summary>
+<a href="https://github.com/itsPoipoi/localsend-cli.yazi">localsend-cli.yazi</a> - Send files and directories to nearby devices with localsend-cli.
+</summary>
+
+```bash
+ya pkg add itsPoipoi/localsend-cli
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/yazi-rs/plugins/tree/main/mount.yazi">yazi-rs/mount.yazi</a> - A mount manager for Yazi, providing disk mount, unmount, and eject functionality.
 
 </summary>
