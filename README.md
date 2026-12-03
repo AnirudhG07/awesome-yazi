@@ -333,6 +333,17 @@ ya pkg add Reledia/miller
 
 <details>
 <summary>
+<a href="https://github.com/philocalyst/mu-view.yazi">mu-view.yazi</a> - preview email files using <a href="https://www.djcbsoftware.nl/code/mu/">mu</a> and <a href="https://lynx.invisible-island.net/">lynx</a>.
+</summary>
+
+```bash
+ya pkg add philocalyst/mu-view
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/AnirudhG07/nbpreview.yazi">nbpreview.yazi</a> - Preview jupyter notebooks (\*.ipynb) files using <a href="https://github.com/paw-lu/nbpreview">nbpreview</a>.
 </summary>
 
