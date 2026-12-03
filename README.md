@@ -1703,6 +1703,17 @@ git clone https://gitee.com/DreamMaoMao/current-size.yazi.git ~/.config/yazi/plu
 
 <details>
 <summary>
+<a href="https://github.com/philyoon/dirpref.yazi">dirpref.yazi</a> - Remember sort, linemode and show_hidden per folder, saved automatically as you change them.
+</summary>
+
+```bash
+ya pkg add philyoon/dirpref
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/dawsers/dual-pane.yazi">dual-pane.yazi</a> - Dual pane navigation like Total Commander.
 </summary>
 
