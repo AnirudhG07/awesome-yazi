@@ -1471,6 +1471,17 @@ ya pkg add yazi-rs/plugins:smart-filter
 
 </details>
 
+<details>
+<summary>
+<a href="https://github.com/tasnimAlam/video-filter.yazi">video-filter.yazi</a> - Filter the current directory to show only video files.
+</summary>
+
+```bash
+ya pkg add tasnimAlam/video-filter
+```
+
+</details>
+
 ### Enter Enhancements
 
 <details>
