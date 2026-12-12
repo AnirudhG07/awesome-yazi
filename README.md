@@ -649,6 +649,9 @@ ya pkg add yazi-rs/plugins:zoom
 
 </details>
 
+- [pin-tabs.yazi](https://github.com/eluisjonathann/yazi-plugins/tree/main/pin-tabs.yazi) - FreeCommander-style persistent pinned tabs (`t p`, `t r`, `<C-Space>`) with accidental close protection.
+- [smart-create.yazi](https://github.com/eluisjonathann/yazi-plugins/tree/main/smart-create.yazi) - Centered create modal that creates a file if an extension is present or a directory otherwise.
+
 ### Jumping
 
 <details>
