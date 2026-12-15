@@ -1839,6 +1839,17 @@ ya pkg add boydaihungst/pref-by-location
 
 <details>
 <summary>
+<a href="https://github.com/BrettKinny/remember-pane.yazi">remember-pane.yazi</a> - Drop-in replacement for toggle-pane that remembers which panes you hid across yazi sessions.
+</summary>
+
+```bash
+ya pkg add BrettKinny/remember-pane
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/boydaihungst/simple-tag.yazi">simple-tag.yazi</a> - Bring tagging feature for linux/windows/macos! The plugin isn't use mactag.
 </summary>
 
