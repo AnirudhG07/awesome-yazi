@@ -798,6 +798,18 @@ ya pkg add yazi-rs/plugins:jump-to-char
 
 <details>
 <summary>
+<a href="https://github.com/toto1384/line-numbers.yazi">line-numbers.yazi</a> - Vim-style hybrid line numbers in the file list (cursor row absolute, others relative), with counts to use them: `5j`, `12gg`, `2gt`.
+</summary>
+
+```bash
+# Requirements: yazi 26.9.1 or nightly
+ya pkg add toto1384/line-numbers
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/AminurAlam/yazi-plugins/blob/main/nextension.yazi">nextension.yazi</a> - jump to next file with different extension than current one.
 </summary>
 
