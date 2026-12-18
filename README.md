@@ -1692,6 +1692,18 @@ ya pkg add Geronfir/bifold
 
 <details>
 <summary>
+<a href="https://github.com/toto1384/column-header.yazi">column-header.yazi</a> - Finder-style column header (Name / Size / Date Modified) over the file list: the sorted column is marked with ▲/▼, and clicking a label sorts by it. Includes a `finder` linemode with size and date.
+</summary>
+
+```bash
+# Requirements: yazi 26.9.1 or nightly
+ya pkg add toto1384/column-header
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://gitee.com/DreamMaoMao/current-size.yazi">current-size.yazi</a> - Get current path size in header bar for yazi plugin/
 </summary>
 
