@@ -1894,6 +1894,18 @@ ya pkg add yohkuri/supaline
 
 <details>
 <summary>
+<a href="https://github.com/toto1384/tag-search.yazi">tag-search.yazi</a> - Show every file and folder with a macOS Finder tag, like clicking a tag in Finder's sidebar. Results open as a search view; uses Spotlight, so it's fast.
+</summary>
+
+```bash
+# Requirements: macOS, tag (brew install tag), yazi 26.9.1 or nightly
+ya pkg add toto1384/tag-search
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/yazi-rs/plugins/tree/main/toggle-pane.yazi">toggle-pane.yazi</a> - Toggle the show, hide, and maximize states for different panes: parent, current, and preview.
 </summary>
 
