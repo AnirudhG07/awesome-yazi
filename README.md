@@ -1114,6 +1114,19 @@ ya pkg add boydaihungst/fuse-archive
 
 <details>
 <summary>
+<a href="https://github.com/Jet-SI/handoff.yazi">handoff.yazi</a> - Copy files to Finder, share via AirDrop, create ZIP archives, and browse and transfer files over SSH on macOS.
+</summary>
+
+```bash
+ya pkg add Jet-SI/handoff
+cfg="${YAZI_CONFIG_HOME:-${XDG_CONFIG_HOME:-$HOME/.config}/yazi}"
+bash "$cfg/plugins/handoff.yazi/assets/setup.sh"
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/Deepak22903/kdeconnect-send.yazi">kdeconnect-send.yazi</a> - Send selected files to your smartphone or other devices using KDE Connect.
 </summary>
 
