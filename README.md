@@ -649,9 +649,6 @@ ya pkg add yazi-rs/plugins:zoom
 
 </details>
 
-- [pin-tabs.yazi](https://github.com/eluisjonathann/yazi-plugins/tree/main/pin-tabs.yazi) - FreeCommander-style persistent pinned tabs (`t p`, `t r`, `<C-Space>`) with accidental close protection.
-- [smart-create.yazi](https://github.com/eluisjonathann/yazi-plugins/tree/main/smart-create.yazi) - Centered create modal that creates a file if an extension is present or a directory otherwise.
-
 ### Jumping
 
 <details>
@@ -817,6 +814,17 @@ ya pkg add AminurAlam/yazi-plugins:nextension
 
 ```bash
 ya pkg add pakhromov/paste-navigate
+```
+
+</details>
+
+<details>
+<summary>
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/proportional-jump.yazi">proportional-jump.yazi</a> - Jump 33% up/down respecting folder/file boundaries.
+</summary>
+
+```bash
+ya pkg add eluisjonathann/yazi-plugins:proportional-jump
 ```
 
 </details>
@@ -1347,6 +1355,17 @@ ya pkg add boydaihungst/simple-mtpfs
 
 <details>
 <summary>
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/smart-create.yazi">smart-create.yazi</a> - Centered create modal that creates a file if an extension is present or a directory otherwise.
+</summary>
+
+```bash
+ya pkg add eluisjonathann/yazi-plugins:smart-create
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/mikilio/snapshots.yazi">snapshots.yazi</a> - Visit past snapshots of your current directory. (Currently supports only btrfs)
 </summary>
 
@@ -1573,6 +1592,17 @@ ya pkg add AnirudhG07/plugins-yazi:copy-file-contents
 
 ```bash
 ya pkg add jessefarinacci/cycle-linemode
+```
+
+</details>
+
+<details>
+<summary>
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/pin-tabs.yazi">pin-tabs.yazi</a> - FreeCommander-style persistent pinned tabs (`t p`, `t r`, `<C-Space>`) with accidental close protection and deterministic restore.
+</summary>
+
+```bash
+ya pkg add eluisjonathann/yazi-plugins:pin-tabs
 ```
 
 </details>
