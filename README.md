@@ -820,7 +820,7 @@ ya pkg add pakhromov/paste-navigate
 
 <details>
 <summary>
-<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/proportional-jump.yazi">proportional-jump.yazi</a> - Jump 33% up/down respecting folder/file boundaries.
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/proportional-jump.yazi">proportional-jump.yazi</a> - Jump vertically by a configurable percentage of the directory list (default 33%), snapping cleanly to folder/file boundaries and list ends.
 </summary>
 
 ```bash
@@ -1355,7 +1355,7 @@ ya pkg add boydaihungst/simple-mtpfs
 
 <details>
 <summary>
-<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/smart-create.yazi">smart-create.yazi</a> - Centered create modal that creates a file if an extension is present or a directory otherwise.
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/smart-create.yazi">smart-create.yazi</a> - A smart way to create a file if an extension is present or a directory otherwise.
 </summary>
 
 ```bash
@@ -1598,7 +1598,7 @@ ya pkg add jessefarinacci/cycle-linemode
 
 <details>
 <summary>
-<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/pin-tabs.yazi">pin-tabs.yazi</a> - FreeCommander-style persistent pinned tabs (`t p`, `t r`, `<C-Space>`) with accidental close protection and deterministic restore.
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/pin-tabs.yazi">pin-tabs.yazi</a> - Pin tabs to a fixed root directory with persistence across sessions, custom tab names, quick return to the pinned root, and accidental close protection.
 </summary>
 
 ```bash
