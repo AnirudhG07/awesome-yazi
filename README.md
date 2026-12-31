@@ -2419,18 +2419,6 @@ ya pkg add doclayer/yazi-doclayer
 
 <details>
 <summary>
-<a href="https://github.com/flynt-theme/flynt-yazi">flynt-yazi</a> - Warm tones with zero visual noise (dark and light flavors).
-</summary>
-
-```bash
-ya pkg add flynt-theme/flynt-yazi:flynt-dark
-ya pkg add flynt-theme/flynt-yazi:flynt-light
-```
-
-</details>
-
-<details>
-<summary>
 <a href="https://github.com/yazi-rs/flavors/tree/main/catppuccin-frappe.yazi">catppuccin-frappe.yazi</a> - Add flavor to yazi with Catppuccin Frappe theme.
 </summary>
 
@@ -2469,6 +2457,18 @@ ya pkg add yazi-rs/flavors:catppuccin-macchiato
 
 ```bash
 ya pkg add yazi-rs/flavors:catppuccin-mocha
+```
+
+</details>
+
+<details>
+<summary>
+<a href="https://github.com/flynt-theme/flynt-yazi">flynt-yazi</a> - Warm tones with zero visual noise (dark and light flavors).
+</summary>
+
+```bash
+ya pkg add flynt-theme/flynt-yazi:flynt-dark
+ya pkg add flynt-theme/flynt-yazi:flynt-light
 ```
 
 </details>
