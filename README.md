@@ -2463,6 +2463,18 @@ ya pkg add yazi-rs/flavors:catppuccin-mocha
 
 <details>
 <summary>
+<a href="https://github.com/flynt-theme/flynt-yazi">flynt-yazi</a> - Warm tones with zero visual noise (dark and light flavors).
+</summary>
+
+```bash
+ya pkg add flynt-theme/flynt-yazi:flynt-dark
+ya pkg add flynt-theme/flynt-yazi:flynt-light
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/dangooddd/kanagawa.yazi">kanagawa.yazi</a> - Kanagawa flavors for Yazi.
 </summary>
 
