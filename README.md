@@ -820,6 +820,17 @@ ya pkg add pakhromov/paste-navigate
 
 <details>
 <summary>
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/proportional-jump.yazi">proportional-jump.yazi</a> - Jump vertically by a configurable percentage of the directory list (default 33%), snapping cleanly to folder/file boundaries and list ends.
+</summary>
+
+```bash
+ya pkg add eluisjonathann/yazi-plugins:proportional-jump
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/dedukun/relative-motions.yazi">relative-motions.yazi</a> - A Yazi plugin based on vim motions.
 </summary>
 
@@ -1357,6 +1368,17 @@ ya pkg add boydaihungst/simple-mtpfs
 
 <details>
 <summary>
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/smart-create.yazi">smart-create.yazi</a> - A smart way to create a file if an extension is present or a directory otherwise.
+</summary>
+
+```bash
+ya pkg add eluisjonathann/yazi-plugins:smart-create
+```
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/mikilio/snapshots.yazi">snapshots.yazi</a> - Visit past snapshots of your current directory. (Currently supports only btrfs)
 </summary>
 
@@ -1595,6 +1617,17 @@ ya pkg add AnirudhG07/plugins-yazi:copy-file-contents
 
 ```bash
 ya pkg add jessefarinacci/cycle-linemode
+```
+
+</details>
+
+<details>
+<summary>
+<a href="https://github.com/eluisjonathann/yazi-plugins/tree/main/pin-tabs.yazi">pin-tabs.yazi</a> - Pin tabs to a fixed root directory with persistence across sessions, custom tab names, quick return to the pinned root, and accidental close protection.
+</summary>
+
+```bash
+ya pkg add eluisjonathann/yazi-plugins:pin-tabs
 ```
 
 </details>
