@@ -1839,7 +1839,7 @@ ya pkg add boydaihungst/pref-by-location
 
 <details>
 <summary>
-<a href="https://github.com/BrettKinny/remember-pane.yazi">remember-pane.yazi</a> - Drop-in replacement for toggle-pane that remembers which panes you hid across yazi sessions.
+<a href="https://github.com/BrettKinny/remember-pane.yazi">remember-pane.yazi</a> - Toggle and maximize panes like toggle-pane, while persisting hidden panes across Yazi sessions.
 </summary>
 
 ```bash
